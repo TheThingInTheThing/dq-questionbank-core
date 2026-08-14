@@ -4,6 +4,16 @@ All notable changes will be documented here. The project follows semantic versio
 
 ## [Unreleased]
 
+### Added
+
+- Reference SQLite storage example (`examples/sqlite_storage_reference.py`)
+  implementing the public `StorageAdapter` protocol with only the standard
+  library. It shows a deterministic canonical `QuestionSet` save/load
+  round-trip (documented upsert on duplicate id), a disposable database path,
+  validation through the existing API, and an explicit trust boundary. The core
+  stays database-neutral; tests use `TemporaryDirectory` so no `.db` artifact is
+  committed. Documented in `docs/storage.md` and linked from the README.
+
 ## [0.2.1] - 2026-08-12
 
 ### Fixed

@@ -46,6 +46,11 @@ JSON / Markdown / LaTeX / DOCX
 - English-language CLI and local browser playground
 - No database, frontend framework, or AI provider lock-in
 
+> **Storage:** the core is database-neutral. See
+> [`docs/storage.md`](docs/storage.md) and the reference
+> `examples/sqlite_storage_reference.py` for a small, standard-library-only
+> SQLite adapter that shows how a canonical `QuestionSet` is saved and loaded.
+
 ## Installation
 
 From a clone:
